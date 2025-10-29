@@ -46,6 +46,7 @@ public class PencatatTugas {
         System.out.println("Tugas: " + getNamaTugas() + ", Tenggat: " + getTenggat());
         System.out.println("Sisa waktu: " + SISA_HARI + " hari");
         System.out.println("Pengingat: " + pengingat);
+        System.out.println("Pengingat Waktu " );
     }
 
     /**
